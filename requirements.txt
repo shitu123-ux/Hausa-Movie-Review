@@ -1,0 +1,6 @@
+gradio
+scikit-learn
+model2vec
+joblib
+numpy
+pandas
