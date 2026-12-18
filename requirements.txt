@@ -1,6 +1,5 @@
-gradio
-scikit-learn
-model2vec
+flask
+gunicorn
 joblib
 numpy
-pandas
+scikit-learn==1.6.1
