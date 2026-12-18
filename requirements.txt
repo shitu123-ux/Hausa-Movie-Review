@@ -4,3 +4,4 @@ model2vec
 joblib
 numpy
 pandas
+bertopic==0.17.4
